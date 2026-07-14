@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/calculo de imposto de renda.iml" filepath="$PROJECT_DIR$/.idea/calculo de imposto de renda.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculos_imposto_de_renda/calculos_imposto_de_renda.iml" filepath="$PROJECT_DIR$/calculos_imposto_de_renda/calculos_imposto_de_renda.iml" />
+    </modules>
+  </component>
+</project>
